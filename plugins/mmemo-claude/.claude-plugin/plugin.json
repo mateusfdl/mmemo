@@ -1,0 +1,12 @@
+{
+  "name": "mmemo",
+  "displayName": "mmemo",
+  "version": "0.1.0",
+  "description": "Append-only memory for the agent, backed by the mmemo CLI. Injects the memory briefing at session start and exposes note/recall/nap/pin/track as slash commands.",
+  "author": {
+    "name": "wagner.silveira"
+  },
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "hooks": "./hooks/hooks.json"
+}
